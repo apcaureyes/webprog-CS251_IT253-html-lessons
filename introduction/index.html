@@ -3,81 +3,114 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Albert's Personal Website</title>
-  <link rel="stylesheet" href="css/rwd.css">
+  <title>Albert Ashley U. Reyes | Personal Profile</title>
+  <link rel="stylesheet" href="css/custom.css">
 </head>
 <body>
 
-  <p id="demo">Click the button to update this text.</p>
-  <button type="button" onclick="myFunction()">Try it</button>
+  <header>
+    <h1>Albert Ashley U. Reyes</h1>
+    <p>BSIT Student | Asia Pacific College</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#goals">Goals</a>
+      <a href="#gallery">Gallery</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <div class="main-column">
+      <section id="about" class="card">
+        <h2>About Me</h2>
+        <p>Hi! My name is <b>Albert Ashley U. Reyes</b>, but you can call me <b>Albert</b>. I'm currently taking up Bachelor of Science in Information Technology at Asia Pacific College.</p>
+        <p>When I'm not busy with classes or deadlines, you can usually find me either at the gym or out on the road.</p>
+      </section>
+
+      <section id="education" class="card">
+        <h2>Education &amp; Background</h2>
+        <table>
+          <tr>
+            <th>Category</th>
+            <th>Details</th>
+          </tr>
+          <tr>
+            <td>Degree</td>
+            <td>BS in Information Technology (BSIT)</td>
+          </tr>
+          <tr>
+            <td>School</td>
+            <td>Asia Pacific College</td>
+          </tr>
+          <tr>
+            <td>Focus Areas</td>
+            <td>Web Programming, Databases, and Networking</td>
+          </tr>
+        </table>
+      </section>
+
+      <section id="hobbies" class="card">
+        <h2>Hobbies &amp; Interests</h2>
+        <ul>
+          <li>Playing PC games</li>
+          <li>Going to the gym</li>
+          <li>Random drives to unwind</li>
+        </ul>
+      </section>
+
+      <section id="goals" class="card">
+        <h2>Goals</h2>
+        <ol>
+          <li>Strengthen my software and web development skills</li>
+          <li>Graduate from Asia Pacific College</li>
+          <li>Build a solid career in the IT industry</li>
+        </ol>
+      </section>
+    </div>
+
+    <aside class="side-column">
+      <div class="card">
+        <h2>Quick Facts</h2>
+        <ul>
+          <li>Based in Metro Manila</li>
+          <li>APC BSIT Student</li>
+          <li>Always up for a late-night drive</li>
+        </ul>
+      </div>
+
+      <div class="card dom-box">
+        <h2>Interactive Info</h2>
+        <p id="demo">Click the button to update this text.</p>
+        <button type="button" onclick="myFunction()">Try it</button>
+
+        <p id="demo2">Profile object info.</p>
+        <p id="demo3">Student class info.</p>
+      </div>
+    </aside>
+
+  </main>
+
+  <section id="gallery" class="gallery-section">
+    <div class="card">
+      <h2>Picture Gallery</h2>
+      <div class="gallery-grid">
+        <img src="./Image (2).jpg" alt="Albert photo 1">
+        <img src="./Image (3).jpg" alt="Albert photo 2">
+        <img src="./Image (4).jpg" alt="Albert photo 3">
+        <img src="./Image (5).jpg" alt="Albert photo 4">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Albert Ashley U. Reyes &bull; View source on <a href="https://github.com/apcaureyes/webprog-CS251_IT253-html-lessons" target="_blank">GitHub</a></p>
+  </footer>
+
   <script src="js/myScript.js"></script>
-
-  <p id="demo2">Profile object info.</p>
   <script src="js/objects.js"></script>
-
-  <p id="demo3">Student class info.</p>
   <script src="js/classes.js"></script>
-
-  <div class="grid-container">
-
-    <div class="item1">
-      <h1>Albert's Personal Website</h1>
-    </div>
-
-    <div class="item2">
-      <ul>
-        <li>About</li>
-        <li>Education</li>
-        <li>Hobbies</li>
-        <li>Goals</li>
-      </ul>
-    </div>
-
-    <div class="item3">
-      <h1>BSIT Student</h1>
-      <p>Hi! My name is Albert Ashley U. Reyes, a Bachelor of Science in Information Technology student at Asia Pacific College.</p>
-     <p>Most of my week goes toward balancing college life with finding time to relax and recharge.</p>
-      <p>Outside of classes, I enjoy hitting the gym, playing PC games, and going on random drives to unwind.</p>
-    </div>
-
-    <div class="item4">
-      <h2>Facts:</h2>
-      <ul>
-        <li>Studying BSIT at Asia Pacific College</li>
-        <li>Building projects with HTML, CSS, JS, and MySQL</li>
-      </ul>
-    </div>
-
-    <div class="item5">
-      <p>Resize the browser window to see the responsive effect.</p>
-    </div>
-
-  </div>
-
-  <hr>
-
-  <div style="text-align: center;">
-    <h2>About Me</h2>
-    <p><b>Hi! My name is Albert Ashley U. Reyes, but you can call me Albert.</b></p>
-
-    <h2>Education &amp; IT Experience</h2>
-    <p><b>Currently studying BSIT at Asia Pacific College.</b></p>
-
-    <h2>Hobbies &amp; Interests</h2>
-    <p><b>Playing PC games, going to the gym, and random driving.</b></p>
-
-    <h2>Goals In Life / Dream</h2>
-    <p><b>Master web programming and software development skills, graduate from Asia Pacific College, and build a solid career in the IT industry.</b></p>
-
-    <h2>Picture Gallery</h2>
-    <img src="./Image (2).jpg" width="300" alt="Albert photo 1">
-    <img src="./Image (3).jpg" width="300" alt="Albert photo 2">
-    <img src="./Image (4).jpg" width="300" alt="Albert photo 3">
-    <img src="./Image (5).jpg" width="300" alt="Albert photo 4">
-
-    <h2>Links &amp; Resources</h2>
-    <p>Check out my code on my <a href="https://github.com/apcaureyes/webprog-CS251_IT253-html-lessons" target="_blank">GitHub Repository</a>.</p>
-  </div>
 
 </body>
 </html>
