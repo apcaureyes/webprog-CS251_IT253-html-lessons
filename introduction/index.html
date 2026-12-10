@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Albert Ashley U. Reyes | Personal Profile</title>
+  <link rel="stylesheet" href="css/mystyle.css">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/rwd.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-wrap">
+      <h1>Albert Ashley U. Reyes</h1>
+      <p class="subtitle">BSIT Student | Asia Pacific College</p>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#lifestyle">Tambay &amp; Hobbies</a>
+        <a href="#goals">Goals</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#links">Links</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="main-col">
+      <section id="about" class="card">
+        <h2>About Me</h2>
+        <p>Hi! My name is <b>Albert Ashley U. Reyes</b>, and you can call me <b>Albert</b>. I'm taking up BS in Information Technology at Asia Pacific College.</p>
+        <p>Outside of classes and requirements, I like keeping things simple—hitting the gym, going on late-night drives, playing PC games, and hanging out with friends.</p>
+      </section>
+
+      <section id="education" class="card">
+        <h2>Education</h2>
+        <table>
+          <tr>
+            <th>Category</th>
+            <th>Details</th>
+          </tr>
+          <tr>
+            <td>Degree</td>
+            <td>BS in Information Technology (BSIT)</td>
+          </tr>
+          <tr>
+            <td>School</td>
+            <td>Asia Pacific College</td>
+          </tr>
+          <tr>
+            <td>Focus Areas</td>
+            <td>HTML, CSS, JavaScript, Databases, and Networking</td>
+          </tr>
+        </table>
+      </section>
+
+      <section id="lifestyle" class="card">
+        <h2>Tambay, Drives &amp; Hobbies</h2>
+        <p>When I need a break from schoolwork, I'm usually out for a chill tambay with the barkada, grabbing food, or driving around to clear my head.</p>
+        <ul>
+          <li>Tambay and hangouts with friends</li>
+          <li>Random night drives</li>
+          <li>Going to the gym</li>
+          <li>Playing PC games</li>
+        </ul>
+      </section>
+
+      <section id="goals" class="card">
+        <h2>Goals</h2>
+        <ol>
+          <li>Improve my web and software development skills</li>
+          <li>Graduate from Asia Pacific College</li>
+          <li>Build a solid career in the IT industry</li>
+        </ol>
+      </section>
+    </div>
+
+    <aside class="side-col">
+      <div class="card">
+        <h2>Quick Facts</h2>
+        <ul>
+          <li>Based in Metro Manila</li>
+          <li>APC BSIT Student</li>
+          <li>Down for tambay or late-night drives</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Interactive Info</h2>
+        <p id="demo">Click the button to update this text.</p>
+        <button type="button" class="btn" onclick="myFunction()">Try it</button>
+        <p id="demo2" class="small-note">Profile object info.</p>
+        <p id="demo3" class="small-note">Student class info.</p>
+      </div>
+    </aside>
+  </main>
+
+  <section id="gallery" class="gallery-box">
+    <div class="card">
+      <h2>Picture Gallery</h2>
+      <p class="small-note">Click a photo to view it bigger.</p>
+
+      <div class="photo-grid">
+        <img src="../tambay-1.jpg" alt="Tambay 1" onclick="openImage('../tambay-1.jpg')">
+        <img src="../drive-1.jpg" alt="Drive 1" onclick="openImage('../drive-1.jpg')">
+        <img src="../tambay-2.jpg" alt="Tambay 2" onclick="openImage('../tambay-2.jpg')">
+        <img src="../life-1.jpg" alt="Life 1" onclick="openImage('../life-1.jpg')">
+        <img src="../life-2.jpg" alt="Life 2" onclick="openImage('../life-2.jpg')">
+        <img src="../tambay-3.jpg" alt="Tambay 3" onclick="openImage('../tambay-3.jpg')">
+        <img src="../tambay-4.jpg" alt="Tambay 4" onclick="openImage('../tambay-4.jpg')">
+        <img src="../drive-2.jpg" alt="Drive 2" onclick="openImage('../drive-2.jpg')">
+        <img src="../drive-3.jpg" alt="Drive 3" onclick="openImage('../drive-3.jpg')">
+        <img src="../gym-1.jpg" alt="Gym 1" onclick="openImage('../gym-1.jpg')">
+        <img src="../tambay-5.jpg" alt="Tambay 5" onclick="openImage('../tambay-5.jpg')">
+        <img src="../campus-1.jpg" alt="Campus 1" onclick="openImage('../campus-1.jpg')">
+        <img src="../drive-4.jpg" alt="Drive 4" onclick="openImage('../drive-4.jpg')">
+      </div>
+    </div>
+  </section>
+
+  <section id="links" class="links-box">
+    <div class="card">
+      <h2>Links &amp; Resources</h2>
+      <p>Check out my code on my <a href="https://github.com/apcaureyes/webprog-CS251_IT253-html-lessons" target="_blank">GitHub Repository</a>.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Albert Ashley U. Reyes | Web Programming</p>
+  </footer>
+
+  <div id="overlay" class="overlay" onclick="closeImage()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <img id="preview-img" src="" alt="Preview">
+      <button type="button" class="close-btn" onclick="closeImage()">Close</button>
+    </div>
+  </div>
+
+  <script src="js/objects.js"></script>
+  <script src="js/classes.js"></script>
+  <script src="js/myScript.js"></script>
+</body>
+</html>
