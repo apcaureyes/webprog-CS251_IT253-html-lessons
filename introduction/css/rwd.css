@@ -21,7 +21,7 @@
     grid-template-columns: 1fr;
   }
 
-  .photo-card img {
+  .photo-grid img {
     height: 210px;
   }
 }
